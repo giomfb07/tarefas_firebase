@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775926081977",
+    "project_id": "tarefas-9b332",
+    "storage_bucket": "tarefas-9b332.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775926081977:android:224d691692a860bb262e68",
+        "android_client_info": {
+          "package_name": "com.example.tarefas_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh3G9gD5VCuCi-aovS0GhOJKkw2JFwB4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
